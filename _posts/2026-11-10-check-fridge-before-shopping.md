@@ -73,7 +73,7 @@ categories: blog
 <h1>먹으려고 산 두부를, 버리려고 꺼낸 적 있다면</h1>
 <p>먼저 챙길 재료를 보고,<br>장보기 중에도 남은 재고를 확인하세요.</p>
 </div>
-<img src="{{ '/assets/images/blog/check-fridge-before-shopping-illustration.png' | relative_url }}" alt="우유와 빵, 장바구니와 기한 알림을 표현한 기존 일러스트" width="1214" height="1295">
+<img src="{{ '/assets/images/articles/hi-shopping.webp' | relative_url }}" alt="우유와 빵, 장바구니와 기한 알림을 표현한 기존 일러스트" width="760" height="811" loading="eager" decoding="async">
 </div>
 <p class="story-byline">2026년 11월 10일 · 안녕재고 제작자</p>
 <div class="story-lead">
@@ -93,7 +93,7 @@ categories: blog
 </div>
 <figure class="story-screen-card story-home">
 <div class="story-screen-window">
-<img src="{{ '/assets/images/blog/check-fridge-before-shopping-home.jpg' | relative_url }}" alt="우유와 두부의 남은 관리 기한을 보여주는 안녕재고 홈 화면 일부" width="1290" height="2796">
+<img src="{{ '/assets/images/blog/check-fridge-before-shopping-home.jpg' | relative_url }}" alt="우유와 두부의 남은 관리 기한을 보여주는 안녕재고 홈 화면 일부" width="1290" height="2796" loading="lazy" decoding="async">
 </div>
 <figcaption>홈에서 예시 재고와 남은 관리 기한을 보여주는 실제 앱 화면 일부.</figcaption>
 </figure>
@@ -109,7 +109,7 @@ categories: blog
 </div>
 <figure class="story-screen-card story-add">
 <div class="story-screen-window">
-<img src="{{ '/assets/images/blog/check-fridge-before-shopping-chat-add.jpg' | relative_url }}" alt="사과 2개를 냉장고에 다음 주까지 기록하는 대화 예시" width="1290" height="2796">
+<img src="{{ '/assets/images/blog/check-fridge-before-shopping-chat-add.jpg' | relative_url }}" alt="사과 2개를 냉장고에 다음 주까지 기록하는 대화 예시" width="1290" height="2796" loading="lazy" decoding="async">
 </div>
 <figcaption>물건·수량·장소·기한을 대화로 남기는 실제 앱 화면 일부.</figcaption>
 </figure>
@@ -124,7 +124,7 @@ categories: blog
 </div>
 <figure class="story-screen-card story-inventory">
 <div class="story-screen-window">
-<img src="{{ '/assets/images/blog/check-fridge-before-shopping-inventory.jpg' | relative_url }}" alt="우유·두부·요거트 등 예시 재고를 보여주는 안녕재고 목록 화면 일부" width="1290" height="2796">
+<img src="{{ '/assets/images/blog/check-fridge-before-shopping-inventory.jpg' | relative_url }}" alt="우유·두부·요거트 등 예시 재고를 보여주는 안녕재고 목록 화면 일부" width="1290" height="2796" loading="lazy" decoding="async">
 </div>
 <figcaption>기록한 예시 재고를 한 목록에서 확인하는 실제 앱 화면 일부.</figcaption>
 </figure>

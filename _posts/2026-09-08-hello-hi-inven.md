@@ -8,6 +8,8 @@ categories: blog
 냉장고 안에 무엇이 남았는지, 어디에 두었는지, 언제까지 챙겨야 하는지.
 집안 물건이 늘어날수록 기억할 것도 함께 늘어납니다.
 
+{% include article-image.html src="/assets/images/articles/hi-shopping.webp" alt="우유와 빵, 장바구니와 기한 알림을 그린 일러스트" width=760 height=811 caption="장보기 전에 집에 남아 있는 식재료를 떠올리는 장면입니다." lead=true %}
+
 안녕재고는 가족이 집안 물품의 이름과 기한을 종이에 적어 관리하던 불편에서 시작했습니다.
 물건이 많아져도 필요한 정보를 쉽게 남기고 다시 찾을 수 있도록, iPhone에서 대화로 쓰는 재고 비서를 만들었습니다.
 
