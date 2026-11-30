@@ -95,7 +95,7 @@ categories: blog
 <div class="story-screen-window">
 <img src="{{ '/assets/images/blog/check-fridge-before-shopping-home.jpg' | relative_url }}" alt="우유와 두부의 남은 관리 기한을 보여주는 안녕재고 홈 화면 일부" width="1290" height="2796" loading="lazy" decoding="async">
 </div>
-<figcaption>홈에서 예시 재고와 남은 관리 기한을 보여주는 실제 앱 화면 일부.</figcaption>
+<figcaption>홈에서 예시 재고와 남은 관리 기한을 보여주는 실제 앱 화면 일부. 안녕재고 1.0.0의 샘플 실행 화면입니다.</figcaption>
 </figure>
 </section>
 <section class="story-scene">
@@ -111,7 +111,7 @@ categories: blog
 <div class="story-screen-window">
 <img src="{{ '/assets/images/blog/check-fridge-before-shopping-chat-add.jpg' | relative_url }}" alt="사과 2개를 냉장고에 다음 주까지 기록하는 대화 예시" width="1290" height="2796" loading="lazy" decoding="async">
 </div>
-<figcaption>물건·수량·장소·기한을 대화로 남기는 실제 앱 화면 일부.</figcaption>
+<figcaption>물건·수량·장소·기한을 대화로 남기는 실제 앱 화면 일부. 안녕재고 1.0.0의 샘플 실행 화면입니다.</figcaption>
 </figure>
 </section>
 <section class="story-scene">
@@ -126,7 +126,7 @@ categories: blog
 <div class="story-screen-window">
 <img src="{{ '/assets/images/blog/check-fridge-before-shopping-inventory.jpg' | relative_url }}" alt="우유·두부·요거트 등 예시 재고를 보여주는 안녕재고 목록 화면 일부" width="1290" height="2796" loading="lazy" decoding="async">
 </div>
-<figcaption>기록한 예시 재고를 한 목록에서 확인하는 실제 앱 화면 일부.</figcaption>
+<figcaption>기록한 예시 재고를 한 목록에서 확인하는 실제 앱 화면 일부. 안녕재고 1.0.0의 샘플 실행 화면입니다.</figcaption>
 </figure>
 </section>
 <section class="story-closing">
