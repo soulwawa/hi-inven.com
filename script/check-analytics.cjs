@@ -23,6 +23,8 @@ function boot({ url = "https://hi-inven.com/blog/?email=private@example.com#toke
   const denied = element("denied", { analyticsChoice: "denied" });
   const granted = element("granted", { analyticsChoice: "granted" });
   const banner = element("banner");
+  settings.getBoundingClientRect = () => ({ bottom: 500 });
+  banner.getBoundingClientRect = () => ({ top: 528 });
   banner.querySelector = () => denied;
   banner.querySelectorAll = () => [denied, granted];
   const config = { dataset: { measurementId, pageUrl: "https://hi-inven.com/blog/", storeUrl } };
@@ -138,6 +140,21 @@ test("debug is opt-in and removed from the reported page; empty/non-web referrer
     assert.equal(options.page_referrer, "");
     assert.equal(options.page_location.includes("?"), false);
   }
+});
+
+test("reopening settings clears the footer only when the banner would cover it", () => {
+  const page = boot({ saved: "denied" });
+  let scrolls = 0;
+  page.settings.scrollIntoView = () => { scrolls++; };
+  page.open();
+  assert.equal(scrolls, 0);
+  page.choose("denied");
+  page.banner.getBoundingClientRect = () => ({ top: 365 });
+  page.open();
+  assert.equal(scrolls, 1);
+  assert.equal(page.context.document.activeElement.dataset.analyticsChoice, "denied");
+  assert.equal(page.values.get("hi-inven.web-analytics.v1"), "denied");
+  assert.deepEqual(page.calls(), []);
 });
 
 test("reopened choice and cross-tab withdrawal disable the tag, clear only GA cookies and reload", () => {

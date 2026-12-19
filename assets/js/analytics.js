@@ -74,6 +74,10 @@
   settings.hidden = false;
   settings.addEventListener("click", () => {
     banner.hidden = false;
+    // Use the reserved bottom space if the fixed banner covers the footer.
+    if (settings.getBoundingClientRect().bottom > banner.getBoundingClientRect().top) {
+      settings.scrollIntoView({ block: "start", behavior: "instant" });
+    }
     banner.querySelector("button").focus();
   });
   banner.querySelectorAll("[data-analytics-choice]").forEach(button => {
