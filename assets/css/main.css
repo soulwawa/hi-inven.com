@@ -655,9 +655,14 @@ button:focus-visible {
   }
 
   .site-footer-inner {
-    align-items: flex-start;
     flex-wrap: wrap;
     gap: 10px 18px;
+  }
+
+  .site-footer-inner > a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
   }
 }
 
@@ -674,6 +679,14 @@ button:focus-visible {
 
   .hero h1 {
     font-size: 38px;
+  }
+
+  .site-footer-inner {
+    row-gap: 0;
+  }
+
+  .site-footer-inner > span {
+    flex-basis: 100%;
   }
 }
 
