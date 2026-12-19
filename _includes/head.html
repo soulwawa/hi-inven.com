@@ -12,4 +12,25 @@
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="icon" href="{{ '/assets/images/app-icon.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  {%- if page.screen_article %}
+  <style>
+    /* Mask only the outside of the 1290 × 2796 device captures. */
+    .post .article-image--device img {
+      border: 0;
+      border-radius: 0;
+      clip-path: inset(0.35% 0.75% round 14% / 6.46%);
+    }
+    .post-content {
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+    /* Keep the choice next to the footer settings, clear of the article. */
+    body:has(.analytics-consent:not([hidden])) { padding-bottom: 0; }
+    .analytics-consent {
+      position: static;
+      width: calc(100% - 32px);
+      margin: 0 auto calc(24px + env(safe-area-inset-bottom, 0px));
+    }
+  </style>
+  {%- endif %}
 </head>
