@@ -11,7 +11,7 @@
   <meta property="og:image" content="{{ '/assets/images/app-icon.png' | absolute_url }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="icon" href="{{ '/assets/images/app-icon.png' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}{% if page.demo_reviewed_build %}?v={{ page.demo_reviewed_build }}{% endif %}">
   {%- if page.screen_article %}
   <style>
     /* Mask only the outside of the 1290 × 2796 device captures. */
@@ -24,7 +24,11 @@
       word-break: keep-all;
       overflow-wrap: anywhere;
     }
-    /* Keep the choice next to the footer settings, clear of the article. */
+  </style>
+  {%- endif %}
+  {%- if page.screen_article or page.layout == "home" %}
+  <style>
+    /* Keep the choice next to the footer settings, clear of app screens. */
     body:has(.analytics-consent:not([hidden])) { padding-bottom: 0; }
     .analytics-consent {
       position: static;

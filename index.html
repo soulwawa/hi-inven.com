@@ -1,20 +1,23 @@
 ---
 layout: home
 title: 안녕재고 - 냉장고 관리·유통기한 알림
+demo_reviewed_build: "1.2.0-3"
 ---
+{% assign demo_poster = '/assets/media/app-demo-poster.jpg' | relative_url | append: '?v=' | append: page.demo_reviewed_build %}
 <section class="hero">
   <div class="hero-demo"
        role="img"
-       aria-label="대화로 우유를 등록하고 기한 알림 안내를 확인하는 안녕재고 앱 화면">
-    <div class="hero-demo-screen">
+       aria-label="‘오늘’에서 ‘냉장실에 뭐 있어?’를 누르면 비서가 네 가지 물건의 수량과 기한을 알려줘요. 재고 탭에서도 냉장실만 골라 볼 수 있어요.">
+    <div class="hero-demo-screen" style="background-image: url('{{ demo_poster }}')">
       <video class="hero-demo-video"
              autoplay
              muted
              loop
              playsinline
              preload="metadata"
-             poster="{{ '/assets/media/app-demo-poster.jpg' | relative_url }}">
-        <source src="{{ '/assets/media/app-demo.mp4' | relative_url }}?v=1" type="video/mp4">
+             poster="{{ demo_poster }}">
+        <source src="{{ '/assets/media/app-demo.mp4' | relative_url }}?v={{ page.demo_reviewed_build }}"
+                type="video/mp4" media="(prefers-reduced-motion: no-preference)">
       </video>
     </div>
   </div>
