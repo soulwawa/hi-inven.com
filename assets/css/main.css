@@ -125,7 +125,6 @@ a:focus-visible {
   aspect-ratio: 0.475;
   right: max(40px, calc((100vw - var(--max-site)) / 2 + 100px));
   bottom: 20px;
-  padding: 7px;
   background: #171817;
   border: 1px solid #303230;
   border-radius: 46px;
@@ -159,10 +158,10 @@ a:focus-visible {
 }
 
 .hero-demo-screen {
-  width: 100%;
-  height: 100%;
+  position: absolute;
+  inset: 7px;
   overflow: hidden;
-  background: url("/assets/media/app-demo-poster.jpg") center / cover no-repeat;
+  background: center / cover no-repeat;
   border-radius: 39px;
 }
 
@@ -582,12 +581,12 @@ button:focus-visible {
   }
 
   .hero {
-    min-height: 760px;
-    align-items: flex-start;
+    min-height: 0;
+    flex-direction: column;
   }
 
   .hero-inner {
-    padding: 58px 0 460px;
+    padding: 40px 0 24px;
   }
 
   .hero h1 {
@@ -599,13 +598,13 @@ button:focus-visible {
   }
 
   .hero-demo {
+    position: relative;
+    order: 1;
     width: clamp(186px, 54vw, 210px);
     height: auto;
-    left: 50%;
     right: auto;
-    bottom: 20px;
-    transform: translateX(-50%);
-    padding: 5px;
+    bottom: auto;
+    margin-bottom: 28px;
     border-radius: 36px;
   }
 
@@ -622,6 +621,7 @@ button:focus-visible {
   }
 
   .hero-demo-screen {
+    inset: 5px;
     border-radius: 31px;
   }
 
